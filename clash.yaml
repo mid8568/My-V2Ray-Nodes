@@ -41,13 +41,6 @@ proxies:
   reality-opts:
     public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
     short-id: d4b7e8c1a9f2b3e5
-- name: DE【高速节点：https://vip.a3f.xyz】11
-  type: ss
-  server: 158.173.140.209
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
 - name: UN【高速节点：https://vip.a3f.xyz】75
   type: ss
   server: 151.242.31.171
@@ -55,30 +48,23 @@ proxies:
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
-- name: IT【高速节点：https://vip.a3f.xyz】3
+- name: DE【高速节点：https://vip.a3f.xyz】11
   type: ss
-  server: 202.50.253.81
+  server: 158.173.140.209
   port: 19999
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
-- name: IT【高速节点：https://vip.a3f.xyz】5
+- name: IT【高速节点：https://vip.a3f.xyz】18
   type: ss
-  server: 202.50.253.99
-  port: 19999
+  server: 202.50.253.27
+  port: 2999
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
 - name: GB【高速节点：https://vip.a3f.xyz】10
   type: ss
   server: 82.153.233.45
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: IT【高速节点：https://vip.a3f.xyz】4
-  type: ss
-  server: 202.50.253.63
   port: 19999
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
@@ -97,16 +83,9 @@ proxies:
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
-- name: IT【高速节点：https://vip.a3f.xyz】6
+- name: IT【高速节点：https://vip.a3f.xyz】3
   type: ss
-  server: 202.50.253.90
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: IT【高速节点：https://vip.a3f.xyz】7
-  type: ss
-  server: 202.50.253.27
+  server: 202.50.253.81
   port: 19999
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
@@ -118,23 +97,9 @@ proxies:
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
-- name: IT【高速节点：https://vip.a3f.xyz】8
+- name: IT【高速节点：https://vip.a3f.xyz】5
   type: ss
-  server: 202.50.253.54
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: IT【高速节点：https://vip.a3f.xyz】18
-  type: ss
-  server: 202.50.253.27
-  port: 2999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: UN【高速节点：https://vip.a3f.xyz】67
-  type: ss
-  server: 202.50.253.18
+  server: 202.50.253.99
   port: 19999
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
@@ -146,10 +111,38 @@ proxies:
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
-- name: UN【高速节点：https://vip.a3f.xyz】78
+- name: IT【高速节点：https://vip.a3f.xyz】7
   type: ss
-  server: 202.50.253.45
-  port: 2999
+  server: 202.50.253.27
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: IT【高速节点：https://vip.a3f.xyz】8
+  type: ss
+  server: 202.50.253.54
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: UN【高速节点：https://vip.a3f.xyz】67
+  type: ss
+  server: 202.50.253.18
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: IT【高速节点：https://vip.a3f.xyz】6
+  type: ss
+  server: 202.50.253.90
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: IT【高速节点：https://vip.a3f.xyz】4
+  type: ss
+  server: 202.50.253.63
+  port: 19999
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
@@ -160,19 +153,6 @@ proxies:
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
-- name: IL【高速节点：https://vip.a3f.xyz】37
-  type: vless
-  server: 5d0319t.nl7.h1clayd.click
-  port: 443
-  uuid: cda0862a-0f87-4be9-8ed8-1d0c9e382839
-  udp: true
-  encryption: none
-  tls: true
-  servername: 5d0319t.nl7.h1clayd.click
-  client-fingerprint: chrome
-  reality-opts:
-    public-key: l-GzBDuNuhnjxoRlZqKvT7jAt_sbVAxhGFsAttO5kXs
-    short-id: 361d0dd59c70516f
 - name: 节点日期：2026-12-17
   type: ss
   server: 79.176.255.9
@@ -180,19 +160,26 @@ proxies:
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
-- name: 🇨🇭CH_1|1.3MB/s
+- name: UN【高速节点：https://vip.a3f.xyz】69
+  type: ss
+  server: 43.160.157.206
+  port: 18888
+  cipher: chacha20-ietf-poly1305
+  password: 4b6bc6ca5a8dc860
+  udp: true
+- name: UN【高速节点：https://vip.a3f.xyz】66
   type: vless
-  server: 153.56.229.45
+  server: 79.182.72.116
   port: 443
-  uuid: e3a5bf36-5607-4fc7-bd56-a11d335e204b
+  uuid: 66f5b7f5-061a-4d6d-bef2-49c91a6ce4c2
   udp: true
   encryption: none
   tls: true
-  servername: db66aft.ch1.h1clayd.click
+  servername: 4cbbbbt.nl28.hopnode.icu
   client-fingerprint: firefox
   reality-opts:
-    public-key: a2q7VwSkDG3F08gwMePswHnrmklQmTRx37KPIg4H2FY
-    short-id: 8e80a263986b5eac
+    public-key: udbCmKnlykY2WcKxqubtj6zQ-KqYFxWzrEGsyouqynQ
+    short-id: fa70d1e471ada5da
 - name: UN【高速节点：https://vip.a3f.xyz】68
   type: ss
   server: 43.160.158.197
@@ -214,6 +201,39 @@ proxies:
     path: /hls/cctv5phd.m3u8
     headers:
       Host: guanwang.awsno.com
+- name: IL【高速节点：https://vip.a3f.xyz】37
+  type: vless
+  server: 5d0319t.nl7.h1clayd.click
+  port: 443
+  uuid: cda0862a-0f87-4be9-8ed8-1d0c9e382839
+  udp: true
+  encryption: none
+  tls: true
+  servername: 5d0319t.nl7.h1clayd.click
+  client-fingerprint: chrome
+  reality-opts:
+    public-key: l-GzBDuNuhnjxoRlZqKvT7jAt_sbVAxhGFsAttO5kXs
+    short-id: 361d0dd59c70516f
+- name: PL【高速节点：https://vip.a3f.xyz】25
+  type: vless
+  server: 212.2.39.52
+  port: 443
+  uuid: 2d6b68d0-8376-4338-8225-db1c8226a6eb
+  udp: true
+  encryption: none
+  tls: true
+  servername: 8d3887t.nl25.h1clayd.shop
+  client-fingerprint: chrome
+  reality-opts:
+    public-key: U7ImjCYEBT1tWOuNwz06qezlLVXsXDkcwVUKfIwV6BM
+    short-id: 3c32e1d148f1b29c
+- name: UN【高速节点：https://vip.a3f.xyz】78
+  type: ss
+  server: 202.50.253.45
+  port: 2999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
 - name: UN【高速节点：https://vip.a3f.xyz】73
   type: vmess
   server: 172.67.190.164
@@ -241,45 +261,6 @@ proxies:
   reality-opts:
     public-key: 9zW5lTDbs9svY-lzlPp-pq0j2Sr6g031SY0E-3xSHDc
     short-id: 2ca59bdc5121f921
-- name: SE【高速节点：https://vip.a3f.xyz】28
-  type: vless
-  server: 150.241.87.52
-  port: 443
-  uuid: ecc0e60a-f2cc-4266-8353-b228df89730a
-  udp: true
-  encryption: none
-  flow: xtls-rprx-vision
-  tls: true
-  servername: pl.galacticworld.online
-  client-fingerprint: chrome
-  reality-opts:
-    public-key: GBO_paFyK9FihgPMH8r_vHa4IKMkSGfvAQ2fhPK_1H4
-- name: PL【高速节点：https://vip.a3f.xyz】25
-  type: vless
-  server: 212.2.39.52
-  port: 443
-  uuid: 2d6b68d0-8376-4338-8225-db1c8226a6eb
-  udp: true
-  encryption: none
-  tls: true
-  servername: 8d3887t.nl25.h1clayd.shop
-  client-fingerprint: chrome
-  reality-opts:
-    public-key: U7ImjCYEBT1tWOuNwz06qezlLVXsXDkcwVUKfIwV6BM
-    short-id: 3c32e1d148f1b29c
-- name: FI【高速节点：https://vip.a3f.xyz】24
-  type: vless
-  server: 164.5.225.125
-  port: 443
-  uuid: 1921f41b-3860-4a73-93c1-2d89e7b44b0b
-  udp: true
-  encryption: none
-  tls: true
-  servername: 55661dt.nl9.hopnode.icu
-  client-fingerprint: firefox
-  reality-opts:
-    public-key: 9e1s10bsHZ6Vj7yNyMOvwi0M-94A8REhBIOke_zJFRY
-    short-id: e1fe01eaac657173
 - name: NE【高速节点：https://vip.a3f.xyz】34
   type: vless
   server: 196.196.148.187
@@ -316,33 +297,32 @@ proxy-groups:
   - UN【高速节点：https://vip.a3f.xyz】79
   - US【高速节点：https://vip.a3f.xyz】19
   - UN【高速节点：https://vip.a3f.xyz】76
-  - DE【高速节点：https://vip.a3f.xyz】11
   - UN【高速节点：https://vip.a3f.xyz】75
-  - IT【高速节点：https://vip.a3f.xyz】3
-  - IT【高速节点：https://vip.a3f.xyz】5
+  - DE【高速节点：https://vip.a3f.xyz】11
+  - IT【高速节点：https://vip.a3f.xyz】18
   - GB【高速节点：https://vip.a3f.xyz】10
-  - IT【高速节点：https://vip.a3f.xyz】4
   - IT【高速节点：https://vip.a3f.xyz】1
   - UN【高速节点：https://vip.a3f.xyz】77
-  - IT【高速节点：https://vip.a3f.xyz】6
-  - IT【高速节点：https://vip.a3f.xyz】7
+  - IT【高速节点：https://vip.a3f.xyz】3
   - 🇮🇹IT_1|1022KB/s
-  - IT【高速节点：https://vip.a3f.xyz】8
-  - IT【高速节点：https://vip.a3f.xyz】18
-  - UN【高速节点：https://vip.a3f.xyz】67
+  - IT【高速节点：https://vip.a3f.xyz】5
   - IT【高速节点：https://vip.a3f.xyz】2
-  - UN【高速节点：https://vip.a3f.xyz】78
+  - IT【高速节点：https://vip.a3f.xyz】7
+  - IT【高速节点：https://vip.a3f.xyz】8
+  - UN【高速节点：https://vip.a3f.xyz】67
+  - IT【高速节点：https://vip.a3f.xyz】6
+  - IT【高速节点：https://vip.a3f.xyz】4
   - ES【高速节点：https://vip.a3f.xyz】14
-  - IL【高速节点：https://vip.a3f.xyz】37
   - 节点日期：2026-12-17
-  - 🇨🇭CH_1|1.3MB/s
+  - UN【高速节点：https://vip.a3f.xyz】69
+  - UN【高速节点：https://vip.a3f.xyz】66
   - UN【高速节点：https://vip.a3f.xyz】68
   - UN【高速节点：https://vip.a3f.xyz】72
+  - IL【高速节点：https://vip.a3f.xyz】37
+  - PL【高速节点：https://vip.a3f.xyz】25
+  - UN【高速节点：https://vip.a3f.xyz】78
   - UN【高速节点：https://vip.a3f.xyz】73
   - IL【高速节点：https://vip.a3f.xyz】36
-  - SE【高速节点：https://vip.a3f.xyz】28
-  - PL【高速节点：https://vip.a3f.xyz】25
-  - FI【高速节点：https://vip.a3f.xyz】24
   - NE【高速节点：https://vip.a3f.xyz】34
   - AT【高速节点：https://vip.a3f.xyz】26
 - name: ⚡ 自动选择
@@ -354,33 +334,32 @@ proxy-groups:
   - UN【高速节点：https://vip.a3f.xyz】79
   - US【高速节点：https://vip.a3f.xyz】19
   - UN【高速节点：https://vip.a3f.xyz】76
-  - DE【高速节点：https://vip.a3f.xyz】11
   - UN【高速节点：https://vip.a3f.xyz】75
-  - IT【高速节点：https://vip.a3f.xyz】3
-  - IT【高速节点：https://vip.a3f.xyz】5
+  - DE【高速节点：https://vip.a3f.xyz】11
+  - IT【高速节点：https://vip.a3f.xyz】18
   - GB【高速节点：https://vip.a3f.xyz】10
-  - IT【高速节点：https://vip.a3f.xyz】4
   - IT【高速节点：https://vip.a3f.xyz】1
   - UN【高速节点：https://vip.a3f.xyz】77
-  - IT【高速节点：https://vip.a3f.xyz】6
-  - IT【高速节点：https://vip.a3f.xyz】7
+  - IT【高速节点：https://vip.a3f.xyz】3
   - 🇮🇹IT_1|1022KB/s
-  - IT【高速节点：https://vip.a3f.xyz】8
-  - IT【高速节点：https://vip.a3f.xyz】18
-  - UN【高速节点：https://vip.a3f.xyz】67
+  - IT【高速节点：https://vip.a3f.xyz】5
   - IT【高速节点：https://vip.a3f.xyz】2
-  - UN【高速节点：https://vip.a3f.xyz】78
+  - IT【高速节点：https://vip.a3f.xyz】7
+  - IT【高速节点：https://vip.a3f.xyz】8
+  - UN【高速节点：https://vip.a3f.xyz】67
+  - IT【高速节点：https://vip.a3f.xyz】6
+  - IT【高速节点：https://vip.a3f.xyz】4
   - ES【高速节点：https://vip.a3f.xyz】14
-  - IL【高速节点：https://vip.a3f.xyz】37
   - 节点日期：2026-12-17
-  - 🇨🇭CH_1|1.3MB/s
+  - UN【高速节点：https://vip.a3f.xyz】69
+  - UN【高速节点：https://vip.a3f.xyz】66
   - UN【高速节点：https://vip.a3f.xyz】68
   - UN【高速节点：https://vip.a3f.xyz】72
+  - IL【高速节点：https://vip.a3f.xyz】37
+  - PL【高速节点：https://vip.a3f.xyz】25
+  - UN【高速节点：https://vip.a3f.xyz】78
   - UN【高速节点：https://vip.a3f.xyz】73
   - IL【高速节点：https://vip.a3f.xyz】36
-  - SE【高速节点：https://vip.a3f.xyz】28
-  - PL【高速节点：https://vip.a3f.xyz】25
-  - FI【高速节点：https://vip.a3f.xyz】24
   - NE【高速节点：https://vip.a3f.xyz】34
   - AT【高速节点：https://vip.a3f.xyz】26
 rules:
