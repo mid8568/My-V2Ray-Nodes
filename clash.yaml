@@ -13,37 +13,13 @@ dns:
   - 1.0.0.1
   - 8.8.4.4
 proxies:
-- name: 🇺🇸US_2|1.3MB/s
-  type: vless
-  server: 193.42.38.158
-  port: 443
-  uuid: 224e5387-a8b9-43e1-b3ae-eef73fe1945c
-  udp: true
-  encryption: none
-  flow: xtls-rprx-vision
-  tls: true
-  servername: www.ubuntu.com
-  client-fingerprint: chrome
-  reality-opts:
-    public-key: 9v1RU3Tryalm3GfYhAVUZYrX1o6PPdoorUAzz0Nvigs
-    short-id: 2bbf564be527e2ca
-- name: 🇺🇸US_9|2.6MB/s
+- name: 🇩🇪DE_3|2.6MB/s
   type: ss
-  server: 157.254.25.9
+  server: 64.204.147.216
   port: 19999
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
-- name: 🇩🇪DE_7|3.9MB/s
-  type: vless
-  server: img.tworiverssoftware.com
-  port: 2082
-  uuid: ss-T-ELEGRAM-ID-@conf0088
-  udp: true
-  encryption: none
-  network: grpc
-  grpc-opts:
-    grpc-service-name: clickqa.co.uk
 - name: GB【高速节点：https://vip.a3f.xyz】12
   type: ss
   server: 82.153.62.145
@@ -51,42 +27,44 @@ proxies:
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
-- name: 🇩🇪DE_4|1.3MB/s
-  type: ss
-  server: 82.153.62.145
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 🇩🇪DE_16|1.3MB/s
+- name: 🇺🇸US_39|1.4MB/s
   type: vless
-  server: 64.204.147.232
-  port: 52014
-  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  server: adheres-scruple.quick-cdn.net
+  port: 443
+  uuid: d2285863-72f2-4ba5-8046-21f5066877ab
   udp: true
   encryption: none
-  flow: xtls-rprx-vision
   tls: true
-  servername: cloudflare.com
-  client-fingerprint: random
-  reality-opts:
-    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
-    short-id: d4b7e8c1a9f2b3e5
-- name: BR【高速节点：https://vip.a3f.xyz】17
+  servername: adheres-scruple.quick-cdn.net
+  client-fingerprint: chrome
+  network: ws
+  ws-opts:
+    path: /ws
+    headers:
+      Host: adheres-scruple.quick-cdn.net
+- name: 🇺🇸US_3|2.7MB/s
+  type: vless
+  server: barbered-mattocks.video-streams.org
+  port: 443
+  uuid: d2285863-72f2-4ba5-8046-21f5066877ab
+  udp: true
+  encryption: none
+  tls: true
+  servername: barbered-mattocks.video-streams.org
+  client-fingerprint: chrome
+  network: ws
+  ws-opts:
+    path: /ws
+    headers:
+      Host: barbered-mattocks.video-streams.org
+- name: BR【高速节点：https://vip.a3f.xyz】13
   type: ss
-  server: 151.244.213.54
+  server: 151.244.213.27
   port: 19999
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
-- name: BR【高速节点：https://vip.a3f.xyz】16
-  type: ss
-  server: 151.244.213.9
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 🇬🇧GB_1|1.9MB/s
+- name: 🇬🇧GB_1|2.0MB/s
   type: vless
   server: 87.82.61.52
   port: 52014
@@ -100,13 +78,6 @@ proxies:
   reality-opts:
     public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
     short-id: d4b7e8c1a9f2b3e5
-- name: 🇧🇷BR_1|1.4MB/s
-  type: ss
-  server: 151.244.213.45
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
 - name: BR【高速节点：https://vip.a3f.xyz】14
   type: ss
   server: 151.244.213.45
@@ -114,16 +85,51 @@ proxies:
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
-- name: BR【高速节点：https://vip.a3f.xyz】13
+- name: BR【高速节点：https://vip.a3f.xyz】16
   type: ss
-  server: 151.244.213.27
+  server: 151.244.213.9
   port: 19999
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
-- name: 🇩🇪DE_17|2.8MB/s
+- name: BR【高速节点：https://vip.a3f.xyz】17
+  type: ss
+  server: 151.244.213.54
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 🇩🇪DE_14|4.1MB/s
   type: vless
-  server: 82.153.62.97
+  server: 151.242.31.25
+  port: 52014
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  udp: true
+  encryption: none
+  flow: xtls-rprx-vision
+  tls: true
+  servername: cloudflare.com
+  client-fingerprint: chrome
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+- name: 🇫🇷FR_3|2.9MB/s
+  type: vless
+  server: 164.138.2.35
+  port: 8443
+  uuid: 5d01aab9-4daf-4d0b-b4b7-467774895419
+  udp: true
+  encryption: none
+  flow: xtls-rprx-vision
+  tls: true
+  servername: apple.com
+  client-fingerprint: chrome
+  reality-opts:
+    public-key: SbVKOEMjK0sIlbwg4akyBg5mL5KZwwB-ed4eEE7YnRc
+    short-id: 6ba85179e30d4fc2
+- name: 🇨🇭CH_1|2.9MB/s
+  type: vless
+  server: 178.83.209.160
   port: 52014
   uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
   udp: true
@@ -135,52 +141,61 @@ proxies:
   reality-opts:
     public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
     short-id: d4b7e8c1a9f2b3e5
-- name: 🇳🇱NL_1|1015KB/s
+- name: 🇧🇪BE_1|3.5MB/s
   type: vless
-  server: 195.123.217.226
-  port: 443
-  uuid: 6688df19-344d-43a4-a88e-74818287e3d2
+  server: 82.152.192.192
+  port: 52014
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
   udp: true
   encryption: none
   flow: xtls-rprx-vision
   tls: true
-  servername: www.ubuntu.com
+  servername: cloudflare.com
+  client-fingerprint: random
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+- name: IL【高速节点：https://vip.a3f.xyz】11
+  type: vless
+  server: c3c488t.de27.hopnode.icu
+  port: 443
+  uuid: e3a5bf36-5607-4fc7-bd56-a11d335e204b
+  udp: true
+  encryption: none
+  tls: true
+  servername: c3c488t.de27.hopnode.icu
   client-fingerprint: chrome
   reality-opts:
-    public-key: JOFRhs2gRd2i2jViV4LIprSTCW4L1KjTBV1D77kvPEg
-    short-id: fbdbf5ffcf9db4f5
-- name: 🇩🇪DE_15|1.1MB/s
+    public-key: Zk12GHYB5_2cNFgJuHRQCN_VGIZfO7qhBuPsRlabalg
+    short-id: 755b0495328ac861
+- name: 🇪🇸ES_1|2.6MB/s
   type: vless
-  server: 37.120.188.7
+  server: 84.75.64.108
   port: 443
-  uuid: 64e6830d-b8f2-47bf-9cf2-3145daa7d4ff
+  uuid: 45e66283-51ea-4184-8104-bef27b73b989
   udp: true
   encryption: none
-  servername: 37.120.188.7
-  network: ws
-  ws-opts:
-    path: /
-    headers:
-      Host: 37.120.188.7
-- name: 🇩🇪DE_5|1.8MB/s
+  flow: xtls-rprx-vision
+  tls: true
+  servername: bcd707t.es21.hopnode.icu
+  client-fingerprint: chrome
+  reality-opts:
+    public-key: WgZwocWa7C-smuu-d1SreoeSHICZ-MTilrIA5XQ0lmY
+    short-id: 44c5c40fa91e2b97
+- name: BR【高速节点：https://vip.a3f.xyz】19
   type: vless
-  server: 37.120.188.7
-  port: 443
-  uuid: 64e6830d-b8f2-47bf-9cf2-3145daa7d4ff
+  server: 151.244.213.61
+  port: 52014
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
   udp: true
   encryption: none
-  network: ws
-  ws-opts:
-    path: /
-    headers:
-      Host: 37.120.188.7
-- name: RU【高速节点：https://vip.a3f.xyz】18
-  type: ss
-  server: 185.184.128.1
-  port: 22
-  cipher: chacha20-ietf-poly1305
-  password: YxcLKKJQXxQYojaF
-  udp: true
+  flow: xtls-rprx-vision
+  tls: true
+  servername: cloudflare.com
+  client-fingerprint: random
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
 - name: BR【高速节点：https://vip.a3f.xyz】3
   type: vless
   server: 151.244.213.25
@@ -209,9 +224,9 @@ proxies:
   reality-opts:
     public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
     short-id: d4b7e8c1a9f2b3e5
-- name: BR【高速节点：https://vip.a3f.xyz】19
+- name: 🇧🇷BR_7|1.7MB/s
   type: vless
-  server: 151.244.213.61
+  server: 151.244.213.52
   port: 52014
   uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
   udp: true
@@ -223,26 +238,34 @@ proxies:
   reality-opts:
     public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
     short-id: d4b7e8c1a9f2b3e5
-- name: 🇩🇪DE_1|1.4MB/s
-  type: ss
-  server: 185.184.128.1
-  port: 22
-  cipher: chacha20-ietf-poly1305
-  password: YxcLKKJQXxQYojaF
-  udp: true
-- name: US【高速节点：https://vip.a3f.xyz】20
+- name: 🇩🇪DE_13|2.1MB/s
   type: vless
-  server: 112.121.184.194
-  port: 10002
-  uuid: 3f66a75b-bea0-4ff7-9f3e-292186dea758
+  server: 82.153.62.97
+  port: 52014
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
   udp: true
   encryption: none
+  flow: xtls-rprx-vision
   tls: true
   servername: cloudflare.com
-  client-fingerprint: firefox
+  client-fingerprint: random
   reality-opts:
-    public-key: Ar36unLg6MCbFSnbEoGRdgK9kgIH4p4GE5KYxRpg7DE
-    short-id: 9c131dce
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+- name: 🇫🇷FR_1|1.3MB/s
+  type: vless
+  server: 82.38.129.56
+  port: 443
+  uuid: b6c542ad-45cc-48e9-90ff-ec8104be68b6
+  udp: true
+  encryption: none
+  flow: xtls-rprx-vision
+  tls: true
+  servername: www.ubuntu.com
+  client-fingerprint: chrome
+  reality-opts:
+    public-key: 2IZ1e6dd9AxPmpCuQCSGkOGRcQgcqgVsodFRL8P6_Q4
+    short-id: ebd1708404ef1393
 - name: DE【高速节点：https://vip.a3f.xyz】10
   type: vless
   server: 153.56.231.178
@@ -256,32 +279,20 @@ proxies:
   reality-opts:
     public-key: N9wHuvC1zMMFD704if4BR6IkKfSXDSraM4QvDs6Dk2k
     short-id: 5d790b096b251cd7
-- name: NE【高速节点：https://vip.a3f.xyz】9
+- name: 🇦🇹AT_1|3.5MB/s
   type: vless
-  server: 196.196.148.227
-  port: 443
-  uuid: 2d0e52a0-2600-46a2-9b98-14ac868ce341
+  server: 82.110.60.16
+  port: 52014
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
   udp: true
   encryption: none
+  flow: xtls-rprx-vision
   tls: true
-  servername: 6d0d3ct.se5.h1clayd.shop
-  client-fingerprint: firefox
+  servername: cloudflare.com
+  client-fingerprint: random
   reality-opts:
-    public-key: N9wHuvC1zMMFD704if4BR6IkKfSXDSraM4QvDs6Dk2k
-    short-id: 5d790b096b251cd7
-- name: IL【高速节点：https://vip.a3f.xyz】11
-  type: vless
-  server: c3c488t.de27.hopnode.icu
-  port: 443
-  uuid: e3a5bf36-5607-4fc7-bd56-a11d335e204b
-  udp: true
-  encryption: none
-  tls: true
-  servername: c3c488t.de27.hopnode.icu
-  client-fingerprint: chrome
-  reality-opts:
-    public-key: Zk12GHYB5_2cNFgJuHRQCN_VGIZfO7qhBuPsRlabalg
-    short-id: 755b0495328ac861
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
 - name: IL【高速节点：https://vip.a3f.xyz】23
   type: vless
   server: 76574ct.nl8.h1clayd.click
@@ -295,20 +306,13 @@ proxies:
   reality-opts:
     public-key: 9zW5lTDbs9svY-lzlPp-pq0j2Sr6g031SY0E-3xSHDc
     short-id: 2ca59bdc5121f921
-- name: 🇩🇪DE_6|1.0MB/s
-  type: vless
-  server: 64.204.147.88
-  port: 52014
-  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+- name: RU【高速节点：https://vip.a3f.xyz】18
+  type: ss
+  server: 185.184.128.1
+  port: 22
+  cipher: chacha20-ietf-poly1305
+  password: YxcLKKJQXxQYojaF
   udp: true
-  encryption: none
-  flow: xtls-rprx-vision
-  tls: true
-  servername: cloudflare.com
-  client-fingerprint: chrome
-  reality-opts:
-    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
-    short-id: d4b7e8c1a9f2b3e5
 - name: FI【高速节点：https://vip.a3f.xyz】25
   type: vless
   server: 164.5.225.111
@@ -323,6 +327,19 @@ proxies:
   reality-opts:
     public-key: oRR27NrdJGzUePePlioVeOrSjROlwzTDIqORVGZm4jY
     short-id: 35743ad235e9b7aa
+- name: NE【高速节点：https://vip.a3f.xyz】9
+  type: vless
+  server: 196.196.148.227
+  port: 443
+  uuid: 2d0e52a0-2600-46a2-9b98-14ac868ce341
+  udp: true
+  encryption: none
+  tls: true
+  servername: 6d0d3ct.se5.h1clayd.shop
+  client-fingerprint: firefox
+  reality-opts:
+    public-key: N9wHuvC1zMMFD704if4BR6IkKfSXDSraM4QvDs6Dk2k
+    short-id: 5d790b096b251cd7
 - name: FI【高速节点：https://vip.a3f.xyz】15
   type: vless
   server: 6eceedt.tr2.safetunn.shop
@@ -337,76 +354,121 @@ proxies:
   reality-opts:
     public-key: oRR27NrdJGzUePePlioVeOrSjROlwzTDIqORVGZm4jY
     short-id: 35743ad235e9b7aa
+- name: CA【高速节点：https://vip.a3f.xyz】24
+  type: vmess
+  server: 188.114.97.6
+  port: 80
+  uuid: 0cf6d970-3f1d-4aae-a989-92a8f76ae3db
+  alterId: 0
+  cipher: auto
+  udp: true
+  network: ws
+  ws-opts:
+    path: /ws?ed
+    headers:
+      Host: vmess.lbw666.dpdns.org
+- name: PL【高速节点：https://vip.a3f.xyz】22
+  type: vless
+  server: 199.19.77.70
+  port: 443
+  uuid: 55bd4521-3f45-4749-9855-6f37d0140984
+  udp: true
+  encryption: none
+  flow: xtls-rprx-vision
+  tls: true
+  servername: da1c91t.es2.hopnode.icu
+  client-fingerprint: chrome
+  reality-opts:
+    public-key: DvIWL_JHH5bv-kBzbR9S6J64hzTmYDg78FsxklNqJlQ
+    short-id: 495b02e4ce9bacd3
+- name: 🇩🇪DE_5|1.3MB/s
+  type: vless
+  server: 31.70.206.203
+  port: 443
+  uuid: cb50423e-92a1-4afb-b767-8bd6bc435b67
+  udp: true
+  encryption: none
+  flow: xtls-rprx-vision
+  tls: true
+  servername: storage.yandexcloud.net
+  client-fingerprint: chrome
+  reality-opts:
+    public-key: k9BuzZPnzofDcPTaa7ROHNIc9ww2jy3tLAJ04GuKvAQ
+    short-id: c44bcdb731f12c41
 proxy-groups:
 - name: 🚀 节点选择
   type: select
   proxies:
   - ⚡ 自动选择
   - DIRECT
-  - 🇺🇸US_2|1.3MB/s
-  - 🇺🇸US_9|2.6MB/s
-  - 🇩🇪DE_7|3.9MB/s
+  - 🇩🇪DE_3|2.6MB/s
   - GB【高速节点：https://vip.a3f.xyz】12
-  - 🇩🇪DE_4|1.3MB/s
-  - 🇩🇪DE_16|1.3MB/s
-  - BR【高速节点：https://vip.a3f.xyz】17
-  - BR【高速节点：https://vip.a3f.xyz】16
-  - 🇬🇧GB_1|1.9MB/s
-  - 🇧🇷BR_1|1.4MB/s
-  - BR【高速节点：https://vip.a3f.xyz】14
+  - 🇺🇸US_39|1.4MB/s
+  - 🇺🇸US_3|2.7MB/s
   - BR【高速节点：https://vip.a3f.xyz】13
-  - 🇩🇪DE_17|2.8MB/s
-  - 🇳🇱NL_1|1015KB/s
-  - 🇩🇪DE_15|1.1MB/s
-  - 🇩🇪DE_5|1.8MB/s
-  - RU【高速节点：https://vip.a3f.xyz】18
+  - 🇬🇧GB_1|2.0MB/s
+  - BR【高速节点：https://vip.a3f.xyz】14
+  - BR【高速节点：https://vip.a3f.xyz】16
+  - BR【高速节点：https://vip.a3f.xyz】17
+  - 🇩🇪DE_14|4.1MB/s
+  - 🇫🇷FR_3|2.9MB/s
+  - 🇨🇭CH_1|2.9MB/s
+  - 🇧🇪BE_1|3.5MB/s
+  - IL【高速节点：https://vip.a3f.xyz】11
+  - 🇪🇸ES_1|2.6MB/s
+  - BR【高速节点：https://vip.a3f.xyz】19
   - BR【高速节点：https://vip.a3f.xyz】3
   - BR【高速节点：https://vip.a3f.xyz】4
-  - BR【高速节点：https://vip.a3f.xyz】19
-  - 🇩🇪DE_1|1.4MB/s
-  - US【高速节点：https://vip.a3f.xyz】20
+  - 🇧🇷BR_7|1.7MB/s
+  - 🇩🇪DE_13|2.1MB/s
+  - 🇫🇷FR_1|1.3MB/s
   - DE【高速节点：https://vip.a3f.xyz】10
-  - NE【高速节点：https://vip.a3f.xyz】9
-  - IL【高速节点：https://vip.a3f.xyz】11
+  - 🇦🇹AT_1|3.5MB/s
   - IL【高速节点：https://vip.a3f.xyz】23
-  - 🇩🇪DE_6|1.0MB/s
+  - RU【高速节点：https://vip.a3f.xyz】18
   - FI【高速节点：https://vip.a3f.xyz】25
+  - NE【高速节点：https://vip.a3f.xyz】9
   - FI【高速节点：https://vip.a3f.xyz】15
+  - CA【高速节点：https://vip.a3f.xyz】24
+  - PL【高速节点：https://vip.a3f.xyz】22
+  - 🇩🇪DE_5|1.3MB/s
 - name: ⚡ 自动选择
   type: url-test
   url: https://www.gstatic.com/generate_204
   interval: 300
   tolerance: 50
   proxies:
-  - 🇺🇸US_2|1.3MB/s
-  - 🇺🇸US_9|2.6MB/s
-  - 🇩🇪DE_7|3.9MB/s
+  - 🇩🇪DE_3|2.6MB/s
   - GB【高速节点：https://vip.a3f.xyz】12
-  - 🇩🇪DE_4|1.3MB/s
-  - 🇩🇪DE_16|1.3MB/s
-  - BR【高速节点：https://vip.a3f.xyz】17
-  - BR【高速节点：https://vip.a3f.xyz】16
-  - 🇬🇧GB_1|1.9MB/s
-  - 🇧🇷BR_1|1.4MB/s
-  - BR【高速节点：https://vip.a3f.xyz】14
+  - 🇺🇸US_39|1.4MB/s
+  - 🇺🇸US_3|2.7MB/s
   - BR【高速节点：https://vip.a3f.xyz】13
-  - 🇩🇪DE_17|2.8MB/s
-  - 🇳🇱NL_1|1015KB/s
-  - 🇩🇪DE_15|1.1MB/s
-  - 🇩🇪DE_5|1.8MB/s
-  - RU【高速节点：https://vip.a3f.xyz】18
+  - 🇬🇧GB_1|2.0MB/s
+  - BR【高速节点：https://vip.a3f.xyz】14
+  - BR【高速节点：https://vip.a3f.xyz】16
+  - BR【高速节点：https://vip.a3f.xyz】17
+  - 🇩🇪DE_14|4.1MB/s
+  - 🇫🇷FR_3|2.9MB/s
+  - 🇨🇭CH_1|2.9MB/s
+  - 🇧🇪BE_1|3.5MB/s
+  - IL【高速节点：https://vip.a3f.xyz】11
+  - 🇪🇸ES_1|2.6MB/s
+  - BR【高速节点：https://vip.a3f.xyz】19
   - BR【高速节点：https://vip.a3f.xyz】3
   - BR【高速节点：https://vip.a3f.xyz】4
-  - BR【高速节点：https://vip.a3f.xyz】19
-  - 🇩🇪DE_1|1.4MB/s
-  - US【高速节点：https://vip.a3f.xyz】20
+  - 🇧🇷BR_7|1.7MB/s
+  - 🇩🇪DE_13|2.1MB/s
+  - 🇫🇷FR_1|1.3MB/s
   - DE【高速节点：https://vip.a3f.xyz】10
-  - NE【高速节点：https://vip.a3f.xyz】9
-  - IL【高速节点：https://vip.a3f.xyz】11
+  - 🇦🇹AT_1|3.5MB/s
   - IL【高速节点：https://vip.a3f.xyz】23
-  - 🇩🇪DE_6|1.0MB/s
+  - RU【高速节点：https://vip.a3f.xyz】18
   - FI【高速节点：https://vip.a3f.xyz】25
+  - NE【高速节点：https://vip.a3f.xyz】9
   - FI【高速节点：https://vip.a3f.xyz】15
+  - CA【高速节点：https://vip.a3f.xyz】24
+  - PL【高速节点：https://vip.a3f.xyz】22
+  - 🇩🇪DE_5|1.3MB/s
 rules:
 - DOMAIN-SUFFIX,local,DIRECT
 - IP-CIDR,127.0.0.0/8,DIRECT,no-resolve
