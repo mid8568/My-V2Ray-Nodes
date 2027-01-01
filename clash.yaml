@@ -13,238 +13,49 @@ dns:
   - 1.0.0.1
   - 8.8.4.4
 proxies:
-- name: 🇩🇪DE_13|3.3MB/s
-  type: vless
-  server: 104.26.6.109
-  port: 2053
-  uuid: 51a0af77-a60c-4d9b-81a4-f50e1b38d90b
+- name: 🇨🇦CA_1|1.3MB/s
+  type: vmess
+  server: ca.vpn.guardxvpn.com
+  port: 22000
+  uuid: c1742547-b479-4af2-b037-af7756734ca3
+  alterId: 0
+  cipher: auto
   udp: true
-  encryption: none
-  tls: true
-  servername: pilot4f8f.pages.dev
-  client-fingerprint: edge
   network: ws
   ws-opts:
-    path: /fp=chrome
+    path: /vynox-ca-vmess-86cc9aaf
     headers:
-      Host: pilot4f8f.pages.dev
-- name: 🇸🇬SG_3|3.4MB/s
+      Host: ca.vpn.guardxvpn.com
+- name: 🇺🇸US_2|1.1MB/s
   type: vless
-  server: 172.64.150.13
-  port: 8443
-  uuid: 51a0af77-a60c-4d9b-81a4-f50e1b38d90b
-  udp: true
-  encryption: none
-  tls: true
-  servername: mohammad38526.pages.dev
-  client-fingerprint: chrome
-  network: ws
-  ws-opts:
-    path: /fp=chrome
-    headers:
-      Host: mohammad38526.pages.dev
-- name: 🇳🇱NL_13|2.8MB/s
-  type: vless
-  server: 172.67.251.27
+  server: c67s2.portablesubmarines.com
   port: 443
-  uuid: ef413bb6-c1f1-4eb9-8b1e-d112ac195a1d
-  udp: true
-  encryption: none
-  tls: true
-  servername: 1-5l3.pages.dev
-  client-fingerprint: chrome
-  network: ws
-  ws-opts:
-    path: /
-    headers:
-      Host: 1-5l3.pages.dev
-- name: 🇺🇸US_2|2.8MB/s
-  type: vless
-  server: 104.17.139.129
-  port: 443
-  uuid: 0e32ff3b-6d67-45da-8846-2331f05b2bb8
-  udp: true
-  encryption: none
-  tls: true
-  servername: magic-c1j.pages.dev
-  client-fingerprint: chrome
-  network: ws
-  ws-opts:
-    path: /
-    headers:
-      Host: magic-c1j.pages.dev
-- name: 🇺🇸US_34|2.9MB/s
-  type: vless
-  server: 172.66.0.225
-  port: 443
-  uuid: 7b102311-43fd-4e8f-877e-8090623c101d
-  udp: true
-  encryption: none
-  tls: true
-  servername: vp58.cc.cd
-  client-fingerprint: chrome
-  network: ws
-  ws-opts:
-    path: /Telegram🇨🇳 @VPNine1
-    headers:
-      Host: vp58.cc.cd
-- name: 🇺🇸US_33|1.7MB/s
-  type: vless
-  server: 104.17.145.43
-  port: 2053
-  uuid: 51a0af77-a60c-4d9b-81a4-f50e1b38d90b
-  udp: true
-  encryption: none
-  tls: true
-  servername: pilot4f8f.pages.dev
-  client-fingerprint: chrome
-  network: ws
-  ws-opts:
-    path: /
-    headers:
-      Host: pilot4f8f.pages.dev
-- name: 🇩🇪DE_12|3.3MB/s
-  type: vless
-  server: snowflake.com
-  port: 443
-  uuid: e818a20d-9bcd-4744-9061-ca51b9c8aeea
-  udp: true
-  encryption: none
-  tls: true
-  servername: wallweb-4ez.pages.dev
-  client-fingerprint: chrome
-  network: ws
-  ws-opts:
-    path: /
-    headers:
-      Host: wallweb-4ez.pages.dev
-- name: 🇩🇪DE_14|4.1MB/s
-  type: vless
-  server: columbia.edu
-  port: 443
-  uuid: e818a20d-9bcd-4744-9061-ca51b9c8aeea
-  udp: true
-  encryption: none
-  tls: true
-  servername: wallweb-4ez.pages.dev
-  client-fingerprint: chrome
-  network: ws
-  ws-opts:
-    path: /
-    headers:
-      Host: wallweb-4ez.pages.dev
-- name: 🇺🇸US_37|2.8MB/s
-  type: vless
-  server: 178.214.127.50
-  port: 443
-  uuid: 4e20435d-755d-49b5-894c-5e068b21389a
+  uuid: 050c401e-3814-4a74-8685-63593439a342
   udp: true
   encryption: none
   flow: xtls-rprx-vision
   tls: true
-  servername: s4z21lap4a.mail.ru
-  client-fingerprint: firefox
+  servername: portal.citygrainla.com
+  client-fingerprint: chrome
   reality-opts:
-    public-key: nxD-AQQE9AvwyyZbE-_MRKROgEIiaiUM_eF-UtpecTg
-    short-id: 208fcaa5883d97bb
-- name: 🇺🇸US_38|2.3MB/s
+    public-key: BlSccfT5tvDIOS7v9VaPd0ulUNhUdvlMjGiNzDNDUHE
+    short-id: 051f20c2344a2dfd
+- name: 🇺🇸US_1|1.0MB/s
   type: vless
-  server: 104.17.158.113
+  server: 82.24.145.119
   port: 443
-  uuid: 7b102311-43fd-4e8f-877e-8090623c101d
+  uuid: 45e66283-51ea-4184-8104-bef27b73b989
   udp: true
   encryption: none
   tls: true
-  servername: vp58.cc.cd
+  servername: a67a39g.us14.garnetvale.icu
   client-fingerprint: chrome
-  network: ws
-  ws-opts:
-    path: /Telegram馃嚚馃嚦 @VPNine1
-    headers:
-      Host: vp58.cc.cd
-- name: 🇺🇸US_35|2.8MB/s
-  type: vless
-  server: 151.101.193.242
-  port: 443
-  uuid: da546ae1-49ee-4d95-9727-49708192125b
-  udp: true
-  encryption: none
-  tls: true
-  servername: grimness-backlogs.cdn-content.com
-  client-fingerprint: chrome
-  network: ws
-  ws-opts:
-    path: /ws
-    headers:
-      Host: grimness-backlogs.cdn-content.com
-- name: 🇺🇸US_36|2.5MB/s
-  type: vless
-  server: minimize-evenness.cdn-content.com
-  port: 443
-  uuid: 72a258a9-281d-41ae-a9d9-2247064923e0
-  udp: true
-  encryption: none
-  tls: true
-  servername: minimize-evenness.cdn-content.com
-  client-fingerprint: chrome
-  network: ws
-  ws-opts:
-    path: /ws
-    headers:
-      Host: minimize-evenness.cdn-content.com
-- name: 🇺🇸US_39|2.8MB/s
-  type: vless
-  server: 151.101.1.242
-  port: 443
-  uuid: 9b733a43-cf91-4ba0-bd76-6ca8b42e827a
-  udp: true
-  encryption: none
-  tls: true
-  servername: piracy-android.video-streams.org
-  client-fingerprint: firefox
-  network: ws
-  ws-opts:
-    path: /ws
-    headers:
-      Host: piracy-android.video-streams.org
-- name: 🇺🇸US_5|2.5MB/s
-  type: vless
-  server: 104.129.165.25
-  port: 2052
-  uuid: 50414e45-4c5f-5a45-5553-2be88f1accda
-  udp: true
-  encryption: none
-  network: ws
-  ws-opts:
-    path: /stream/PANEL_ZEUS/2be88f1accda?TELEGRAM--B2Hub-B2Hub-B2Hub-B2Hub-B2Hub-B2Hub-B2Hub-B2Hub-B2Hub-B2Hub--TELEGRAM
-    headers:
-      Host: amzihve0uvgs.l9z3peezungs.workers.dev
-- name: 🇳🇱NL_2|3.6MB/s
-  type: vless
-  server: admin.trial-test.ir
-  port: 2052
-  uuid: 50414e45-4c5f-5a45-5553-2be88f1accda
-  udp: true
-  encryption: none
-  network: ws
-  ws-opts:
-    path: /stream/PANEL_ZEUS/2be88f1accda?TELEGRAM--B2Hub-B2Hub-B2Hub-B2Hub-B2Hub-B2Hub-B2Hub-B2Hub-B2Hub-B2Hub--TELEGRAM
-    headers:
-      Host: amzihve0uvgs.l9z3peezungs.workers.dev
-- name: 节点日期：2027-01-01
-  type: ss
-  server: a-3f5364904830.cuivert.ir
-  port: 443
-  cipher: chacha20-ietf-poly1305
-  password: gAw6IR1oWX52SIqv3kQJPl3pOWcBI-Z20F3YpXYsADo
-  udp: true
-- name: 🇳🇱NL_1|3.3MB/s
-  type: ss
-  server: a-3f5364904830.cuivert.ir
-  port: 443
-  cipher: chacha20-ietf-poly1305
-  password: gAw6IR1oWX52SIqv3kQJPl3pOWcBI-Z20F3YpXYsADo
-  udp: true
+  reality-opts:
+    public-key: S7fbBSpzx7IBASkiG15eWBL1yMFD-P40jFsD-VRduxs
+    short-id: 28b99a1914c6d218
+  network: grpc
+  grpc-opts:
+    grpc-service-name: 27275890f08a
 - name: NL【高速节点：https://vip.a3f.xyz】1
   type: vless
   server: 95.155.131.160
@@ -259,158 +70,6 @@ proxies:
   reality-opts:
     public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
     short-id: d4b7e8c1a9f2b3e5
-- name: 🇫🇷FR_4|1.7MB/s
-  type: vless
-  server: 38.109.228.106
-  port: 52014
-  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-  udp: true
-  encryption: none
-  flow: xtls-rprx-vision
-  tls: true
-  servername: cloudflare.com
-  client-fingerprint: random
-  reality-opts:
-    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
-    short-id: d4b7e8c1a9f2b3e5
-- name: 🇨🇱CL_1|1.8MB/s
-  type: vless
-  server: 207.210.103.16
-  port: 52014
-  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-  udp: true
-  encryption: none
-  flow: xtls-rprx-vision
-  tls: true
-  servername: cloudflare.com
-  client-fingerprint: random
-  reality-opts:
-    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
-    short-id: d4b7e8c1a9f2b3e5
-- name: 🇳🇱NL_15|2.1MB/s
-  type: vless
-  server: 77.238.236.239
-  port: 443
-  uuid: 7b102311-43fd-4e8f-877e-8090623c101d
-  udp: true
-  encryption: none
-  tls: true
-  servername: vp58.cc.cd
-  client-fingerprint: chrome
-  network: ws
-  ws-opts:
-    path: /
-    headers:
-      Host: vp58.cc.cd
-- name: 🇬🇧GB_4|3.5MB/s
-  type: vless
-  server: 87.106.65.110
-  port: 443
-  uuid: 7b102311-43fd-4e8f-877e-8090623c101d
-  udp: true
-  encryption: none
-  tls: true
-  servername: vp58.cc.cd
-  client-fingerprint: chrome
-  network: ws
-  ws-opts:
-    path: /
-    headers:
-      Host: vp58.cc.cd
-- name: 🇩🇪DE_11|2.6MB/s
-  type: vless
-  server: 66.151.43.131
-  port: 443
-  uuid: 62b94836-6a13-433f-958c-f40362e9c272
-  udp: true
-  encryption: none
-  tls: true
-  servername: xinlove.pages.dev
-  client-fingerprint: chrome
-  network: ws
-  ws-opts:
-    path: /
-    headers:
-      Host: xinlove.pages.dev
-- name: 🇩🇪DE_1|4.1MB/s
-  type: trojan
-  server: 171.22.114.64
-  port: 8443
-  password: 0c075281-23c1-4e73-b52f-86e6991a537c
-  udp: true
-  sni: k5acb.jtpy.bwj.8g.edush.ccwu.cc
-  network: ws
-  ws-opts:
-    path: /pg/li8571-f86256e9bb5299f2
-    headers: {}
-- name: 🇩🇪DE_4|3.0MB/s
-  type: vless
-  server: 5.45.103.67
-  port: 443
-  uuid: f3dbaf82-6151-ea0c-5fca-9baaff1ffbcb
-  udp: true
-  encryption: none
-  tls: true
-  servername: 80wpx.8who.e02.0l.edui.bbroot.com
-  client-fingerprint: chrome
-  network: ws
-  ws-opts:
-    path: /pg/li8571-f86256e9bb5299f2
-    headers:
-      Host: 80wpx.8who.e02.0l.edui.bbroot.com
-- name: 🇩🇪DE_2|3.8MB/s
-  type: trojan
-  server: 178.105.105.182
-  port: 8443
-  password: 0c075281-23c1-4e73-b52f-86e6991a537c
-  udp: true
-  sni: k5acb.jtpy.bwj.8g.edush.ccwu.cc
-  network: ws
-  ws-opts:
-    path: /pg/li8571-f86256e9bb5299f2
-    headers: {}
-- name: 🇳🇱NL_14|2.3MB/s
-  type: vless
-  server: sub-edge-11-1g.xrent.cloud
-  port: 10451
-  uuid: 9dfb0711-9a1b-47c7-af00-1b8260e79886
-  udp: true
-  encryption: none
-  flow: xtls-rprx-vision
-  tls: true
-  servername: passport.yandex.ru
-  client-fingerprint: chrome
-  reality-opts:
-    public-key: 7vCnf3zEJwCEYQOBg0SMnFGt6s9pO7xrIRe-Nb_0gXk
-    short-id: 5d83969d9d73dcbe
-- name: 🇫🇷FR_3|3.0MB/s
-  type: vless
-  server: 45.8.147.155
-  port: 443
-  uuid: ea773469-7fe9-42fb-9373-a4587bcd29ed
-  udp: true
-  encryption: none
-  flow: xtls-rprx-vision
-  tls: true
-  servername: www.asus.com
-  client-fingerprint: chrome
-  reality-opts:
-    public-key: jcB3MqFtGVXmofVa9--aw6gXowR-GkyBUlynqLlBbQA
-    short-id: 66b0cc1f14a27ff9
-- name: 🇩🇪DE_16|3.0MB/s
-  type: vless
-  server: 157.22.192.233
-  port: 443
-  uuid: 235235d8-698d-4d1e-8174-f81d8ec0991d
-  udp: true
-  encryption: none
-  flow: xtls-rprx-vision
-  tls: true
-  servername: www.wildberries.ru
-  client-fingerprint: chrome
-  reality-opts:
-    public-key: H-qLz5id6T1EZqkQfiLR4L313-UdNuNq30Dw5uT-sjI
-    short-id: 843f1527bf032568
 - name: US【高速节点：https://vip.a3f.xyz】2
   type: vmess
   server: guanwang.awsno.com
@@ -425,94 +84,28 @@ proxies:
     path: /hls/cctv5phd.m3u8
     headers:
       Host: guanwang.awsno.com
-- name: PL【高速节点：https://vip.a3f.xyz】11
-  type: vless
-  server: 199.19.77.70
-  port: 443
-  uuid: 55bd4521-3f45-4749-9855-6f37d0140984
-  udp: true
-  encryption: none
-  flow: xtls-rprx-vision
-  tls: true
-  servername: da1c91t.es2.hopnode.icu
-  client-fingerprint: chrome
-  reality-opts:
-    public-key: DvIWL_JHH5bv-kBzbR9S6J64hzTmYDg78FsxklNqJlQ
-    short-id: 495b02e4ce9bacd3
 proxy-groups:
 - name: 🚀 节点选择
   type: select
   proxies:
   - ⚡ 自动选择
   - DIRECT
-  - 🇩🇪DE_13|3.3MB/s
-  - 🇸🇬SG_3|3.4MB/s
-  - 🇳🇱NL_13|2.8MB/s
-  - 🇺🇸US_2|2.8MB/s
-  - 🇺🇸US_34|2.9MB/s
-  - 🇺🇸US_33|1.7MB/s
-  - 🇩🇪DE_12|3.3MB/s
-  - 🇩🇪DE_14|4.1MB/s
-  - 🇺🇸US_37|2.8MB/s
-  - 🇺🇸US_38|2.3MB/s
-  - 🇺🇸US_35|2.8MB/s
-  - 🇺🇸US_36|2.5MB/s
-  - 🇺🇸US_39|2.8MB/s
-  - 🇺🇸US_5|2.5MB/s
-  - 🇳🇱NL_2|3.6MB/s
-  - 节点日期：2027-01-01
-  - 🇳🇱NL_1|3.3MB/s
+  - 🇨🇦CA_1|1.3MB/s
+  - 🇺🇸US_2|1.1MB/s
+  - 🇺🇸US_1|1.0MB/s
   - NL【高速节点：https://vip.a3f.xyz】1
-  - 🇫🇷FR_4|1.7MB/s
-  - 🇨🇱CL_1|1.8MB/s
-  - 🇳🇱NL_15|2.1MB/s
-  - 🇬🇧GB_4|3.5MB/s
-  - 🇩🇪DE_11|2.6MB/s
-  - 🇩🇪DE_1|4.1MB/s
-  - 🇩🇪DE_4|3.0MB/s
-  - 🇩🇪DE_2|3.8MB/s
-  - 🇳🇱NL_14|2.3MB/s
-  - 🇫🇷FR_3|3.0MB/s
-  - 🇩🇪DE_16|3.0MB/s
   - US【高速节点：https://vip.a3f.xyz】2
-  - PL【高速节点：https://vip.a3f.xyz】11
 - name: ⚡ 自动选择
   type: url-test
   url: https://www.gstatic.com/generate_204
   interval: 300
   tolerance: 50
   proxies:
-  - 🇩🇪DE_13|3.3MB/s
-  - 🇸🇬SG_3|3.4MB/s
-  - 🇳🇱NL_13|2.8MB/s
-  - 🇺🇸US_2|2.8MB/s
-  - 🇺🇸US_34|2.9MB/s
-  - 🇺🇸US_33|1.7MB/s
-  - 🇩🇪DE_12|3.3MB/s
-  - 🇩🇪DE_14|4.1MB/s
-  - 🇺🇸US_37|2.8MB/s
-  - 🇺🇸US_38|2.3MB/s
-  - 🇺🇸US_35|2.8MB/s
-  - 🇺🇸US_36|2.5MB/s
-  - 🇺🇸US_39|2.8MB/s
-  - 🇺🇸US_5|2.5MB/s
-  - 🇳🇱NL_2|3.6MB/s
-  - 节点日期：2027-01-01
-  - 🇳🇱NL_1|3.3MB/s
+  - 🇨🇦CA_1|1.3MB/s
+  - 🇺🇸US_2|1.1MB/s
+  - 🇺🇸US_1|1.0MB/s
   - NL【高速节点：https://vip.a3f.xyz】1
-  - 🇫🇷FR_4|1.7MB/s
-  - 🇨🇱CL_1|1.8MB/s
-  - 🇳🇱NL_15|2.1MB/s
-  - 🇬🇧GB_4|3.5MB/s
-  - 🇩🇪DE_11|2.6MB/s
-  - 🇩🇪DE_1|4.1MB/s
-  - 🇩🇪DE_4|3.0MB/s
-  - 🇩🇪DE_2|3.8MB/s
-  - 🇳🇱NL_14|2.3MB/s
-  - 🇫🇷FR_3|3.0MB/s
-  - 🇩🇪DE_16|3.0MB/s
   - US【高速节点：https://vip.a3f.xyz】2
-  - PL【高速节点：https://vip.a3f.xyz】11
 rules:
 - DOMAIN-SUFFIX,local,DIRECT
 - IP-CIDR,127.0.0.0/8,DIRECT,no-resolve
